@@ -23,4 +23,4 @@ Everything is built to be cloned, run, pulled apart, and adapted — working acr
 
 If you're building with AI agents, practical LLM apps, or smart-home hardware, feel free to connect on [LinkedIn](https://www.linkedin.com/in/shrikant-m/).
 
-Or just pick a project below and start breaking it. That's usually more fun.
+Or just pick a project below and start breaking it - that's usually more fun.
